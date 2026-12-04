@@ -133,6 +133,13 @@ return {
                 html = { "htmlbeautifier" },
                 sh = { "beautysh" },
                 lua = { "stylua" },
+                sql = { "pg_format" },
+                yaml = { "yamlfmt" },
+            },
+            formatters = {
+                yamlfmt = {
+                    prepend_args = { "-formatter", "indent=4,retain_line_breaks=true" },
+                },
             },
             default_format_opts = {
                 lsp_format = "fallback",
